@@ -125,7 +125,7 @@ export function Comparison({
       {
         lang: l,
         title: 'IncomeWeave · ' + m.title,
-        author: 'Yediel Cojuc',
+        author: 'YC - Z3ld0',
         sections,
       },
       'json',

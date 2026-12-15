@@ -624,9 +624,9 @@ function App() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Yediel Cojuc
+                YC - Z3ld0
               </a>
-              {' · Z3ld0 · '}
+              {' · '}
               {new Date().getFullYear()}
             </span>
             <button className="text-btn" onClick={() => setModal('help')}>

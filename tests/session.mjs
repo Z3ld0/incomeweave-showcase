@@ -188,7 +188,7 @@ try {
     await signature.locator('a').getAttribute('href'),
     'https://www.ycojuc.dev/',
   )
-  assert.equal(await signature.locator('a').textContent(), 'Yediel Cojuc')
+  assert.equal(await signature.locator('a').textContent(), 'YC - Z3ld0')
   assert.doesNotMatch(
     await select('body').innerText(),
     /Cliente Delta|Saturday 10/,
@@ -199,7 +199,7 @@ try {
       await lang(l)
       assert.equal(
         await signature.innerText(),
-        'Made by Yediel Cojuc · Z3ld0 · ' + year,
+        'Made by YC - Z3ld0 · ' + year,
       )
       assert.ok(
         await signature.evaluate((el) => el.scrollWidth <= el.clientWidth),
@@ -233,7 +233,7 @@ try {
   await page.reload()
   assert.equal(
     await signature.innerText(),
-    'Made by Yediel Cojuc · Z3ld0 · ' + (year + 1),
+    'Made by YC - Z3ld0 · ' + (year + 1),
   )
   console.log(
     'PASS footer, author link, 3 languages, offline January ' + (year + 1),
