@@ -1,0 +1,243 @@
+.bk-fields,
+.bk-cuts {
+  border: 0;
+  min-inline-size: 0;
+}
+.bk-form p.bk-info,
+.bk-entry p {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: #bbb5c4;
+}
+.bk-selection {
+  border: 1px solid #322e39;
+  background: #09080c;
+  border-radius: 12px;
+}
+.bk-row,
+.bk-upload {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  padding: 13px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.bk-row small,
+.bk-upload small {
+  display: block;
+  font-size: 13px;
+  color: #b6b0c1;
+  margin-top: 2px;
+  font-weight: 460;
+}
+.bk-row + .bk-row {
+  border-top: 1px solid var(--line);
+}
+.bk-row input {
+  margin: 0;
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+  accent-color: var(--pink);
+}
+.bk-row small.bk-replace {
+  color: #ffb8d6;
+}
+.bk-cuts {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+.bk-cuts legend {
+  float: left;
+  color: var(--lilac);
+  font-weight: 600;
+  font-size: 14px;
+  align-self: center;
+  padding-left: 16px;
+}
+.bk-cuts button {
+  margin: 6px 16px 6px 5px;
+}
+.bk-cuts > div {
+  grid-column: 1/-1;
+  overflow: auto;
+  max-height: 28dvh;
+  border-top: 1px solid var(--line);
+}
+.bk-upload {
+  border: 1px dashed #726282;
+  border-radius: 12px;
+  background: #18131e;
+  position: relative;
+  min-width: 0;
+}
+.bk-upload svg {
+  color: var(--lilac);
+  flex: none;
+}
+.bk-upload input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.bk-upload:focus-within {
+  outline: 2px solid var(--lilac);
+  outline-offset: 3px;
+}
+.bk-form .form-buttons {
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.bk-form .btn:disabled {
+  opacity: 0.75;
+}
+.bk-reveal {
+  margin-top: 6px;
+}
+.bk-done .btn {
+  margin-left: auto;
+}
+.bk-entry {
+  border-top: 1px solid #332f39;
+  margin-top: 22px;
+  padding-top: 17px;
+}
+.bk-entry h3 {
+  margin: 0 0 6px;
+}
+.bk-choices {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.bk-choices .btn {
+  flex: 1;
+}
+.bk-choices svg,
+.bk-footer svg {
+  color: var(--lilac);
+}
+.bk-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #130e19;
+  border-left: 2px solid var(--lilac);
+  margin-bottom: 20px;
+  padding: 10px 14px;
+  font-size: 14px;
+}
+.bk-status p {
+  color: #e9d8ff;
+}
+.iw-delay {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  margin-top: 20px;
+  background: #070709;
+  scroll-margin-top: 20px;
+}
+.iw-delay-open {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  text-align: start;
+  gap: 14px;
+  padding: 22px 26px;
+  border-radius: inherit;
+}
+.iw-delay-open:hover {
+  background: #0e0b11;
+}
+.iw-delay-open > svg:first-child {
+  color: var(--pink);
+}
+.iw-delay-open > svg:last-child {
+  color: var(--lilac);
+  margin-inline-start: auto;
+}
+.iw-delay-open[aria-expanded='true'] > svg:last-child {
+  transform: rotate(180deg);
+}
+.iw-delay-open small {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 430;
+  letter-spacing: normal;
+  line-height: 1.45;
+  margin-top: 5px;
+}
+.iw-delay-body {
+  padding: 0 26px 24px;
+}
+.iw-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 18px;
+  margin-top: 4px;
+}
+.iw-links .mw-jump,
+.iw-links .guide-open,
+.iw-delay-jump {
+  margin: 0;
+  min-height: 32px;
+}
+.iw-delay-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #d6afff;
+  font-weight: 560;
+  font-size: 14px;
+}
+.iw-delay-jump:hover {
+  color: white;
+}
+@media (max-width: 760px) {
+  .bk-row {
+    padding: 9px 12px;
+    gap: 10px;
+  }
+  .bk-cuts legend {
+    padding-left: 12px;
+  }
+  .bk-cuts button {
+    margin: 0 12px;
+  }
+  .bk-choices {
+    display: grid;
+  }
+  .bk-form .form-buttons {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .bk-form .form-buttons .btn {
+    padding-inline: 9px;
+    font-size: 13px;
+  }
+  .iw-delay {
+    border-radius: 16px;
+  }
+  .iw-delay-open {
+    padding: 18px 16px;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .iw-delay-open > svg {
+    margin-top: 2px;
+  }
+  .iw-delay-open small {
+    font-size: 13px;
+  }
+  .iw-delay-body {
+    padding: 0 16px 18px;
+  }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="IncomeWeave">
+  <path d="M8 54C16 52 18 43 22 35C25 28 28 22 31 14" stroke="#F43F9B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M32 56C28 48 29 40 30 33C31 26 32 20 32 11" stroke="#C084FC" stroke-width="7" stroke-linecap="round"/>
+  <path d="M56 54C48 52 46 43 42 35C39 28 36 22 33 14" stroke="#793CFF" stroke-width="7" stroke-linecap="round"/>
+</svg>

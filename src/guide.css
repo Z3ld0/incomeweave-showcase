@@ -1,0 +1,366 @@
+.guide-open,
+.guide-exit,
+.guide-context,
+.guide-count,
+.guide-sample,
+.guide-progress,
+.guide-controls,
+.guide-controls > div,
+.guide-lesson,
+.guide-metrics strong {
+  display: flex;
+  align-items: center;
+}
+.guide-open {
+  display: inline-flex;
+  color: #d6afff;
+  gap: 4px;
+  font-weight: 560;
+  font-size: 14px;
+  margin-left: 6px;
+}
+.guide-open:hover,
+.guide-exit:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.guide-open svg {
+  transform: rotate(180deg);
+}
+.guide-exit {
+  font-size: 14px;
+  gap: 6px;
+  padding: 9px;
+  color: #ddd8e8;
+}
+.guide {
+  max-width: 1040px;
+  padding-block: 36px 48px;
+}
+.guide-context,
+.guide-controls {
+  justify-content: space-between;
+  gap: 14px;
+}
+.guide-count,
+.guide-sample {
+  gap: 9px;
+  color: #b8b0c5;
+  font-size: 14px;
+  font-weight: 530;
+}
+.guide-sample svg {
+  color: var(--pink);
+  font-size: 20px;
+}
+.guide-progress {
+  gap: 5px;
+  margin-left: 5px;
+}
+.guide-progress i {
+  width: 34px;
+  height: 4px;
+  border-radius: 10px;
+  background: #36333e;
+}
+.guide-progress .done {
+  background: var(--pink);
+}
+.guide-copy {
+  margin: 22px 0 24px;
+}
+.guide h1 {
+  outline: 0;
+}
+.guide-copy p {
+  color: #c0bbc8;
+  margin-top: 9px;
+  font-size: 17px;
+  max-width: 75ch;
+}
+.guide-demo {
+  background: #08070b;
+  border-radius: 20px;
+  border: 1px solid #302a39;
+  overflow: hidden;
+}
+.guide .mv-flowPanel {
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+.guide .mv-mapContent {
+  padding: 30px 24px;
+}
+.guide .mv-netNode {
+  min-height: 193px;
+}
+.guide .mv-sourceNode {
+  grid-template-columns: minmax(0, 1fr) max-content;
+  gap: 10px;
+}
+.guide .mv-sourceNode:has(.mv-switch) {
+  grid-template-columns: 38px minmax(0, 1fr) max-content;
+}
+.guide .mv-sourceNode:has(.mv-switch) .mv-sourceIcon {
+  display: none;
+}
+.guide .mv-sourceNode .mv-sourceMain {
+  overflow: visible;
+}
+.guide .mv-sourceShare {
+  white-space: nowrap;
+}
+.guide .mv-sourceNode:hover {
+  background: none;
+}
+.guide .mv-switch {
+  outline: 2px solid #dd89ee;
+  outline-offset: 4px;
+}
+.guide .mv-switch:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 6px;
+}
+.guide .mv-sourceNode.is-excluded,
+.guide .mv-mobileSource.is-excluded {
+  opacity: 1;
+}
+.guide .is-excluded .mv-sourceIcon {
+  filter: grayscale(1);
+}
+.guide .is-excluded .mv-sourceAmount,
+.guide .is-excluded .mv-mobileSourceText > span:last-child {
+  color: #bbb1c3;
+  text-decoration: line-through;
+}
+.guide .mv-sourceName,
+.guide .mv-mobileName {
+  white-space: normal;
+}
+.guide .mv-flowSvg > g {
+  transition: opacity 0.3s ease;
+}
+.guide-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+  padding: 22px 24px 24px;
+  border-top: 1px solid #28242e;
+}
+.guide-metrics > div {
+  min-width: 0;
+}
+.guide-metrics > div + div {
+  border-left: 1px solid #302936;
+  padding-left: 22px;
+}
+.guide-metrics > div > span {
+  font-size: 14px;
+  color: #b8b3c1;
+}
+.guide-metrics strong {
+  font-size: clamp(18px, 2vw, 25px);
+  font-weight: 590;
+  letter-spacing: -0.035em;
+  gap: 9px;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}
+.guide-coverage strong {
+  color: #dcbbff;
+}
+.guide[data-cut='true'] .guide-coverage strong {
+  color: var(--pink);
+}
+.guide-coverage del,
+.guide-coverage svg {
+  color: #aba4b7;
+  font-size: 0.7em;
+}
+.guide-coverage strong > span {
+  animation: coverage-in 0.25s ease-out;
+}
+@keyframes coverage-in {
+  from {
+    opacity: 0.45;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.guide-lesson {
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 22px;
+}
+.guide-lesson svg {
+  flex-shrink: 0;
+  color: var(--lilac);
+}
+.guide-lesson p {
+  font-size: 15px;
+  color: #dcd6e6;
+}
+.guide-lesson p + p {
+  color: #b7b1c0;
+  margin-top: 4px;
+}
+.guide-controls {
+  margin-top: 24px;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+}
+.guide-controls > div {
+  gap: 14px;
+}
+.guide-controls .btn {
+  min-height: 46px;
+}
+.guide-controls .btn:disabled {
+  background: #2a242f;
+  color: #b5aebb;
+  border-color: #3d3541;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 840px) {
+  .guide {
+    padding: 20px 0 24px;
+    max-width: 600px;
+  }
+  .guide .mv-mapContent {
+    padding: 6px 14px 13px;
+  }
+  .guide .mv-mobileSource {
+    gap: 10px;
+    padding-right: 7px;
+  }
+  .guide .mv-mobileSources {
+    grid-auto-rows: minmax(60px, auto);
+  }
+  .guide .mv-flowMobile {
+    height: 114px;
+  }
+  .guide .mv-mobileNetNode {
+    min-height: 56px;
+  }
+  .guide-metrics {
+    padding: 12px 14px;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .guide-metrics > div + div {
+    border: 0;
+    padding: 0;
+  }
+  .guide-metrics > div:last-child {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    border-top: 1px solid #29242e;
+    padding-top: 9px;
+  }
+  .guide-metrics > div > span {
+    font-size: 12px;
+  }
+  .guide-metrics strong {
+    font-size: 16px;
+    gap: 5px;
+  }
+  .guide-metrics > div:nth-child(2) {
+    text-align: right;
+  }
+  .guide-metrics > div:nth-child(2) strong {
+    justify-content: flex-end;
+  }
+  .guide-copy {
+    margin: 16px 0;
+  }
+  .guide-copy p,
+  .guide-lesson p {
+    font-size: 14px;
+  }
+  .guide-progress i {
+    width: 14px;
+    height: 3px;
+  }
+  .guide-progress,
+  .guide-count,
+  .guide-sample {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .guide-controls {
+    margin-top: 16px;
+    gap: 8px;
+    flex-direction: column;
+  }
+  .guide-controls > div {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .guide-controls .btn {
+    padding-inline: 12px;
+    font-size: 14px;
+  }
+  .guide-controls .bright {
+    flex: 1;
+  }
+  .guide-exit {
+    padding: 6px 0 6px 8px;
+  }
+  .guide .mv-mobileSourceEnd {
+    gap: 12px;
+  }
+  .guide .mv-mobileNetNode .mv-lossTag {
+    font-size: 11px;
+  }
+  .guide-demo {
+    border-radius: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .guide-open {
+    margin-left: 0;
+    display: flex;
+    min-height: 30px;
+  }
+}
+@media (max-width: 380px) {
+  .guide-progress {
+    display: none;
+  }
+  .guide-controls .btn {
+    font-size: 13px;
+  }
+  .guide .mv-mobileNetNode {
+    padding: 9px;
+    gap: 6px;
+  }
+  .guide .mv-mobileNetNode strong {
+    font-size: 17px;
+  }
+  .guide .mv-mobileNetNode .mv-netIndicator {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .guide-coverage strong > span {
+    animation: none;
+  }
+  .guide .mv-flowSvg > g {
+    transition: none;
+  }
+}

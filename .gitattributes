@@ -1,0 +1,4 @@
+# Keep the bytes hashed by the offline worker independent of core.autocrlf.
+/index.html text eol=lf
+/public/THIRD-PARTY-NOTICES.txt text eol=lf
+/public/mark.svg text eol=lf
