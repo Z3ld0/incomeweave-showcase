@@ -154,9 +154,9 @@ const words = {
     'La couverture correspond au rapport entre les revenus actifs et les dépenses essentielles. Chaque devise a sa carte. La stabilité estimée ne modifie pas les montants.',
   ],
   by: [
-    'Created by YC - Z3ld0',
-    'Creada por YC - Z3ld0',
-    'Créée par YC - Z3ld0',
+    'Created by Yedi Cojuc',
+    'Creada por Yedi Cojuc',
+    'Créée par Yedi Cojuc',
   ],
   change: ['Change currency', 'Cambiar moneda', 'Changer de devise'],
   newMap: [

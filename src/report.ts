@@ -115,7 +115,7 @@ export function report(
   return {
     lang: l,
     title: 'IncomeWeave · ' + t.subtitle + (demo ? ' · ' + t.demo : ''),
-    author: 'YC - Z3ld0',
+    author: 'Yedi Cojuc',
     sections: sections.filter((section) => section.rows.length),
   }
 }

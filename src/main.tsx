@@ -624,7 +624,7 @@ function App() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                YC - Z3ld0
+                Yedi Cojuc
               </a>
               {' · '}
               {new Date().getFullYear()}
